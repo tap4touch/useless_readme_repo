@@ -1,1 +1,1 @@
-Useless
+Useless repository
